@@ -15,6 +15,7 @@ permissions:
 
 jobs:
   dummy:
+    runs-on: pere
     steps:
     - name: Checkout
       uses: cloudbees-io/checkout@v1
