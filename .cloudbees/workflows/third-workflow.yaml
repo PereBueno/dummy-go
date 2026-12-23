@@ -16,16 +16,7 @@ permissions:
 jobs:
   dummy:
     runs-on: pere
-    steps:
-    - name: Checkout
-      uses: cloudbees-io/checkout@v1
-      with:
-        ref: ${{ cloudbees.scm.ref }}
-        fetch-depth: 0
-
-    - name: Setup git credentials
-      uses: cloudbees-io/configure-git-global-credentials@v1
-
+    steps:    
     - name: Dummy wait
       uses: docker://alpine:3.20.2
       run: |
